@@ -17,6 +17,8 @@ Using CSV files to store data may not be the most performant, using a full on da
 
 I chose to hard code a delay of 5 seconds into the script for each iteration, giving decent resolution without overwhelming either the machine or any logging endpoints.
 
+I didn't add any automated tests to the project, instead relying on manually testing against a virtual machine and iterating from there.
+
 ## Scaling Issues
 
 Each instance of the script will write to a file referencing the day and the hostname of the machine.
